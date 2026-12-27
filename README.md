@@ -45,6 +45,18 @@ Download `Quest_of_Ki_PC_v0.1.0_Windows.zip` from the [latest release](../../rel
 
 Windows 10/11 x64. Optional animated scenes require Windows H.264 video support.
 
+## Building from source
+
+Requires MinGW-w64 (`g++` and `windres`) on PATH, or pass its `bin` folder explicitly:
+
+```powershell
+.\build-windows.ps1
+# or
+.\build-windows.ps1 -Toolchain "C:\msys64\mingw64\bin"
+```
+
+This compiles the C++17 sources in `src/` plus the icon resource in `resources/` and produces `Quest of Ki.exe` in the repo root. The optional animated-cutscene videos (`video/ishtar.mp4`, `video/quox.mp4`) are included in the release ZIP; keep a `video/` folder next to the executable for Animated mode.
+
 ## Español
 
 Port nativo de Quest of Ki para Windows. Mantiene la jugabilidad y el audio de NES leyendo tu propia ROM, con presentación panorámica, torre de progreso, contador de muertes, tres perfiles independientes, guardado automático al entrar en cada piso y soporte para mando. Disponible en inglés, español y japonés.
